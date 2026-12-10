@@ -83,6 +83,11 @@ a minute and follow the **Planets** option, so a body you take off the chart has
 no sensors either. Use them in automations, templates, or any other card, for
 example `sensor.ha_skyfield_mars_altitude` above 0 to know when Mars is up.
 
+Every body moves a little each minute, so each sensor records a new state every
+minute. If you don't want that in your history, exclude them in the
+[recorder](https://www.home-assistant.io/integrations/recorder/) config with
+`entity_globs: sensor.ha_skyfield_*`.
+
 ### Migrating from YAML configuration
 
 An `ha_skyfield:` block in `configuration.yaml` still works. The first time Home

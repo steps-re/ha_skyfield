@@ -26,6 +26,9 @@ CONF_HORIZONTAL_FLIP = "horizontal_flip"
 # strings.json
 POSITION_KINDS = ("altitude", "azimuth")
 
+# where the entry's Sky lives in hass.data[DOMAIN]
+DATA_SKY = "sky"
+
 # What the integration does with no opinion expressed. The location is not here
 # because its default is wherever Home Assistant has been told home is.
 #

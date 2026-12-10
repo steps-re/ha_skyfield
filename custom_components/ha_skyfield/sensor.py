@@ -19,9 +19,8 @@ from homeassistant.helpers.update_coordinator import (
 )
 from homeassistant.util import Throttle
 
+from .const import DATA_SKY, POSITION_KINDS
 from .const import DOMAIN as INTEGRATION_DOMAIN
-from .const import POSITION_KINDS
-from .integration import DATA_SKY
 
 _LOGGER = logging.getLogger(__name__)
 

@@ -46,16 +46,17 @@ from .const import (
     CONF_SHOW_CONSTELLATIONS,
     CONF_SHOW_LEGEND,
     CONF_SHOW_TIME,
+    DATA_SKY,
     DOMAIN,
 )
 
 _LOGGER = logging.getLogger(__name__)
 
-# The one sky, and whether the routes to it have been laid down. Both hang off
-# hass.data[DOMAIN] because a view is registered once for the life of the
-# process while the sky is rebuilt whenever the options change, so the views
-# have to look the sky up rather than hold on to one.
-DATA_SKY = "sky"
+# Whether the routes to the sky have been laid down (the sky itself is DATA_SKY
+# in const.py). Both hang off hass.data[DOMAIN] because a view is registered
+# once for the life of the process while the sky is rebuilt whenever the
+# options change, so the views have to look the sky up rather than hold on to
+# one.
 DATA_SERVING = "serving"
 
 # the sensors for where each body is; see sensor.py
